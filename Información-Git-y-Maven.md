@@ -1,6 +1,16 @@
 **Instrucciones y comandos interesantes a utilizar:**
 
+git clone {dirección del repositorio}
 
+git add . {para empaquetar el proyecto}
+
+git commit -m "mensaje del commit"
+
+git push origin {rama a la que hacer push, ejs. master o modulo1Tania}
+
+Para trabajar sobre rama y no sobre master
+
+git checkout {nombre de rama, ej: modulo1Tania desde dentro de la carpeta clonada}
 
 **Aplicaciones externas:** 
 
