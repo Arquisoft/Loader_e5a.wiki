@@ -1,0 +1,17 @@
+# Documentación
+
+Generar índice lateral para el PDF
+
+Indicar que el campo st-01 son los dos grupos que realizan la práctica
+
+Quitar opcionales no implementados y reescribir los implementados
+
+Escenarios de calidad: son tanto los atributos de calidad como las restricciones, si las restricciones no tienen pruebas se debe especificar.
+
+Justificaciones: Deben estar las restricciones y justificaciones 
+
+Añadir que Parser lee el fichero maestro y explicarlo (nota en el diagrama)
+
+# Código
+
+aislar InsertP con SpringBoots
