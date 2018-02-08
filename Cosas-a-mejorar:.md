@@ -14,6 +14,8 @@ Añadir que Parser lee el fichero maestro y explicarlo (nota en el diagrama)
 
 Agensts Management modificar en gráficos por Loader.
 
+Preguntar a Aquilino para la creación del índice lateral del pdf
+
 # Código
 
 aislar InsertP con SpringBoots
