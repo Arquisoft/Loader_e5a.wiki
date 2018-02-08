@@ -10,11 +10,11 @@ Escenarios de calidad: son tanto los atributos de calidad como las restricciones
 
 Justificaciones: Deben estar las restricciones y justificaciones 
 
-Añadir que Parser lee el fichero maestro y explicarlo (nota en el diagrama)
+Añadir que Parser lee el fichero maestro y explicarlo (nota en el diagrama) -> Realizado por Tania
 
-Agensts Management modificar en gráficos por Loader.
+Agensts Management modificar en gráficos por Loader -> Realizado por Tania.
 
 
 # Código
 
-aislar InsertP con SpringBoots
+Aislar InsertP con SpringBoots
