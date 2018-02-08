@@ -1,6 +1,6 @@
 # Documentación
 
-Generar índice lateral para el PDF
+Generar índice lateral para el PDF -> Realizado por Tania.
 
 Indicar que el campo st-01 son los dos grupos que realizan la práctica
 
