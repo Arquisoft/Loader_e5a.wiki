@@ -12,6 +12,8 @@ Justificaciones: Deben estar las restricciones y justificaciones
 
 Añadir que Parser lee el fichero maestro y explicarlo (nota en el diagrama)
 
+Agensts Management modificar en gráficos por Loader.
+
 # Código
 
 aislar InsertP con SpringBoots
