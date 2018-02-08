@@ -2,9 +2,9 @@
 
 Generar índice lateral para el PDF -> Realizado por Tania.
 
-Indicar que el campo st-01 son los dos grupos que realizan la práctica
+Indicar que el campo st-01 son los dos grupos que realizan la práctica -> Realizado por Tania.
 
-Quitar opcionales no implementados y reescribir los implementados
+Quitar opcionales no implementados y reescribir los implementados -> Realizado por Tania.
 
 Escenarios de calidad: son tanto los atributos de calidad como las restricciones, si las restricciones no tienen pruebas se debe especificar.
 
