@@ -8,7 +8,7 @@ Quitar opcionales no implementados y reescribir los implementados -> Realizado p
 
 Escenarios de calidad: son tanto los atributos de calidad como las restricciones, si las restricciones no tienen pruebas se debe especificar.
 
-Justificaciones: Deben estar las restricciones y justificaciones. Motivos por qué decidimos leer el fichero maestro desde el parser
+Justificaciones: Deben estar las restricciones y justificaciones. Motivos por qué decidimos leer el fichero maestro desde el parser. Añadir decisión del identificador.
 
 Añadir que Parser lee el fichero maestro y explicarlo (nota en el diagrama) -> Realizado por Tania
 
