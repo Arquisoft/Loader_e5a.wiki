@@ -15,3 +15,7 @@ Borrar AT001 de la justificación del InciManager
 Modificar tablas de justificaciones para añadir las restricciones en la columna de atributos
 
 Volver a añadir el otro grupo como Stakeholder
+
+9.3.1.2.1 Quitar los elementos que pertenezcan a otros paquetes
+
+9.3.1.1 Colocar los componentes externos como sistemas independientes borrando o cambiando el color
